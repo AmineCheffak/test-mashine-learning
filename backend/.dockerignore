@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.egg-info
+*.egg
+venv
+.env
+.pytest_cache
+.coverage
+docker-compose.yml
+README.md
